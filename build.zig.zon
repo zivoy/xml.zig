@@ -1,0 +1,19 @@
+.{
+    .name = .xmlc,
+    .fingerprint = 0xd2331b55bb6b0721,
+    .minimum_zig_version = "0.15.1",
+
+    .version = "0.2.0",
+    .dependencies = .{
+        .xmlc_upstream = .{
+            .url = "git+https://github.com/ooxi/xml.c#2cb2dcaf2b4d6ff42346e8c58eefd28559666747",
+            .hash = "N-V-__8AAEvkAABowCK-SKhfxy6UbOuQ1Mej1OlRw8AnsY71",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "lib.zig",
+        "xml.zig",
+    },
+}
